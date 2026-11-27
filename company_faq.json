@@ -1,0 +1,95 @@
+{
+  "company_name": "Skiez Technologies",
+  "website": "https://www.skieztechnologies.org/",
+  "industry": "Information Technology",
+  "founded": "2013",
+  "founder": "Dr. S. Davidraj",
+  "about": "Skiez Technologies helps businesses transform ideas into scalable digital products through modern web development, software solutions, and technology consulting. Founded in 2013, the company provides innovative and scalable custom IT solutions, including full-stack development, UI/UX design, mobile app development, and result-driven digital marketing.",
+  "services": [
+    "Web Development",
+    "Mobile App Development",
+    "UI/UX Design",
+    "Cloud Solutions",
+    "AI and Machine Learning",
+    "Data Analytics",
+    "Full Stack Development",
+    "Digital Marketing",
+    "Custom software development"
+  ],
+  "industries": [
+    "Startups",
+    "E-commerce",
+    "Education",
+    "Healthcare",
+    "Small and medium enterprises",
+    "Enterprise"
+  ],
+  "work_process": [
+    "Discovery: understand business goals, requirements, and target audience",
+    "Strategy and Design: create a roadmap and intuitive prototypes",
+    "Development: build the solution with cleaner code and scalability",
+    "Launch and Scale: deploy the product and provide ongoing support"
+  ],
+  "technology_examples": [
+    "React",
+    "Next.js",
+    "Flutter",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "MongoDB",
+    "Express.js",
+    "Node.js"
+  ],
+  "website_metrics": {
+    "client_satisfaction": "98%",
+    "projects_delivered": "50+",
+    "countries_served": "10+"
+  },
+  "email": "info@skiezdigital.com",
+  "phone": "+91 82200 43041",
+  "location": "Chengalpattu / Chennai, Tamil Nadu, India",
+  "working_hours": "Contact the team for current availability.",
+  "career_openings": [
+    {
+      "title": "Flutter Developer",
+      "location": "On-site",
+      "type": "Full-time",
+      "salary": "₹14,000 to ₹20,000"
+    },
+    {
+      "title": "Telemarketing Executive",
+      "location": "On-site",
+      "type": "Full-time",
+      "salary": "₹10,000 to ₹20,000 plus incentives"
+    }
+  ],
+  "internships": [
+    "UI/UX Design Intern",
+    "MERN Stack Development Intern",
+    "Digital Marketing Intern",
+    "Flutter Development Intern"
+  ],
+  "trainee_programs": [
+    "Full Stack Web Development Trainee Program",
+    "UI/UX Design Trainee Program"
+  ],
+  "faq": [
+    {
+      "question": "What does Skiez Technologies do?",
+      "answer": "Skiez Technologies develops web and mobile applications, provides UI/UX design, cloud solutions, AI and machine learning services, data analytics, and digital marketing."
+    },
+    {
+      "question": "How can I contact Skiez Technologies?",
+      "answer": "Call +91 82200 43041 or email info@skiezdigital.com. The team is based in Chengalpattu / Chennai, Tamil Nadu, India."
+    },
+    {
+      "question": "Does Skiez Technologies develop mobile apps?",
+      "answer": "Yes. The company develops cross-platform mobile apps with Flutter, and native apps for iOS and Android."
+    },
+    {
+      "question": "Does Skiez Technologies offer internships?",
+      "answer": "Yes. Website listings include UI/UX Design, MERN Stack Development, Digital Marketing, and Flutter Development internships."
+    }
+  ]
+}
