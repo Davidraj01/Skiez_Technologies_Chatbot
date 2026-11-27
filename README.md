@@ -10,7 +10,7 @@ prepared for deployment on Render and embedding with a single script tag.
 | `main.py` | FastAPI API: `/api/chat` (Groq), `/api/health`, serves `/static/*` |
 | `company_faq.json` | The **only** company facts the bot may use; edit to update its knowledge |
 | `static/embed.js` | The widget. One `<script>` line adds it to any website |
-| `static/style.css`, `static/human-avatar.svg` | Widget styles and human assistant avatar |
+| `static/style.css`, `static/skiez-friendly-chat-assistant-badge.png` | Widget styles and assistant avatar |
 | `index.html` | Standalone preview page at `/` |
 | `render.yaml` | Render Blueprint (service settings) |
 | `.env.example` | Environment variables (copy to `.env` for local runs; **never commit `.env`**) |
