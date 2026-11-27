@@ -26,7 +26,7 @@
     const root = host.attachShadow({ mode: "open" });
 
     root.innerHTML = `
-      <link rel="stylesheet" href="${asset("style.css?v=5")}">
+      <link rel="stylesheet" href="${asset("style.css?v=6")}">
       <button class="launcher" id="launcher" aria-label="Open SkiezBot chat" aria-expanded="false">
         <span class="launcher-label">Chat with us</span>
         <span class="launcher-icon" aria-hidden="true">
