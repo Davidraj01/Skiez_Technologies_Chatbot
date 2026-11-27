@@ -1,6 +1,6 @@
 # SkiezBot: website chatbot (FastAPI + Groq)
 
-AI chat assistant for https://www.skieztechnologies.org. Built by the Skiez AI/ML team;
+Aira is the AI chat assistant for https://www.skieztechnologies.org. Built by the Skiez AI/ML team;
 prepared for deployment on Render and embedding with a single script tag.
 
 ## What's here

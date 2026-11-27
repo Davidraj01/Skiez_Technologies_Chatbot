@@ -120,14 +120,14 @@ def chat(payload: ChatRequest, request: Request):
     if not api_key or api_key == "your_groq_api_key_here":
         raise HTTPException(
             status_code=503,
-            detail="SkiezBot is not connected yet. Please contact us at info@skiezdigital.com.",
+            detail="Aira is not connected yet. Please contact us at info@skiezdigital.com.",
         )
 
     check_rate_limit(client_ip(request))
 
     company = load_company_info()
     system_prompt = f"""
-You are SkiezBot, the professional AI website assistant for {company.get('company_name', 'our company')}.
+You are Aira, the professional AI website assistant for {company.get('company_name', 'our company')}.
 Respond in a warm, polished, concise and helpful way.
 Use only the company information below for company-specific claims.
 Never invent prices, contact details, services, policies, customer names or guarantees.
@@ -171,10 +171,10 @@ VERIFIED COMPANY INFORMATION:
         raise
     except AuthenticationError:
         # Visible in Render logs; visitors get a friendly message
-        print("SkiezBot: Groq rejected the API key. Check GROQ_API_KEY in the Render dashboard.")
+        print("Aira: Groq rejected the API key. Check GROQ_API_KEY in the Render dashboard.")
         raise HTTPException(
             status_code=503,
-            detail="SkiezBot is not connected yet. Please contact us at info@skiezdigital.com.",
+            detail="Aira is not connected yet. Please contact us at info@skiezdigital.com.",
         )
     except APIError:
         raise HTTPException(status_code=502, detail="The AI service is temporarily unavailable. Please try again.")

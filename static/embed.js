@@ -27,7 +27,7 @@
 
     root.innerHTML = `
       <link rel="stylesheet" href="${asset("style.css?v=8")}">
-      <button class="launcher" id="launcher" aria-label="Open SkiezBot chat" aria-expanded="false">
+      <button class="launcher" id="launcher" aria-label="Open Aira chat" aria-expanded="false">
         <span class="launcher-label">Chat with us</span>
         <span class="launcher-icon" aria-hidden="true">
           <img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="">
@@ -35,11 +35,11 @@
         </span>
       </button>
 
-      <section class="chat-window" id="chatWindow" aria-label="SkiezBot chat" aria-hidden="true">
+      <section class="chat-window" id="chatWindow" aria-label="Aira chat" aria-hidden="true">
         <header class="chat-header">
-          <div class="avatar-wrap"><img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="Skiez friendly chat assistant"></div>
+          <div class="avatar-wrap"><img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="Aira, Skiez friendly chat assistant"></div>
           <div class="header-copy">
-            <strong>SkiezBot</strong>
+            <strong>Aira</strong>
             <span class="subtitle">Your friendly AI assistant</span>
             <span class="status"><i></i> Online · Ready to help</span>
           </div>
@@ -53,7 +53,7 @@
           <div class="message-row bot-row">
             <img class="mini-avatar" src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="">
             <div>
-              <div class="bubble bot-bubble">Hi there! 👋<br>I'm SkiezBot, your assistant.<br>What can I help you with?</div>
+              <div class="bubble bot-bubble">Hi there! 👋<br>I'm Aira, your assistant at Skiez.<br>What can I help you with?</div>
               <time>Just now</time>
             </div>
           </div>
@@ -143,7 +143,7 @@
 
       const typing = document.createElement("div");
       typing.className = "typing";
-      typing.textContent = "SkiezBot is typing…";
+      typing.textContent = "Aira is typing…";
       scroll.appendChild(typing);
       scroll.scrollTop = scroll.scrollHeight;
 
