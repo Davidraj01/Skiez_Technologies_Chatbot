@@ -26,18 +26,18 @@
     const root = host.attachShadow({ mode: "open" });
 
     root.innerHTML = `
-      <link rel="stylesheet" href="${asset("style.css?v=7")}">
+      <link rel="stylesheet" href="${asset("style.css?v=8")}">
       <button class="launcher" id="launcher" aria-label="Open SkiezBot chat" aria-expanded="false">
         <span class="launcher-label">Chat with us</span>
         <span class="launcher-icon" aria-hidden="true">
-          <img src="${asset("skiezbot-avatar.jpg")}" alt="">
+          <img src="${asset("human-avatar.svg")}" alt="">
           <span class="launcher-dot"></span>
         </span>
       </button>
 
       <section class="chat-window" id="chatWindow" aria-label="SkiezBot chat" aria-hidden="true">
         <header class="chat-header">
-          <div class="avatar-wrap"><img src="${asset("skiezbot-avatar.jpg")}" alt="SkiezBot friendly assistant avatar"></div>
+          <div class="avatar-wrap"><img src="${asset("human-avatar.svg")}" alt="SkiezBot human assistant avatar"></div>
           <div class="header-copy">
             <strong>SkiezBot</strong>
             <span class="subtitle">Your friendly AI assistant</span>
@@ -51,7 +51,7 @@
 
         <div class="chat-scroll" id="chatScroll">
           <div class="message-row bot-row">
-            <img class="mini-avatar" src="${asset("skiezbot-avatar.jpg")}" alt="">
+            <img class="mini-avatar" src="${asset("human-avatar.svg")}" alt="">
             <div>
               <div class="bubble bot-bubble">Hi there! 👋<br>I'm SkiezBot, your assistant.<br>What can I help you with?</div>
               <time>Just now</time>
@@ -115,7 +115,7 @@
       if (role === "bot") {
         const avatar = document.createElement("img");
         avatar.className = "mini-avatar";
-        avatar.src = asset("skiezbot-avatar.jpg");
+        avatar.src = asset("human-avatar.svg");
         avatar.alt = "";
         row.appendChild(avatar);
       }
