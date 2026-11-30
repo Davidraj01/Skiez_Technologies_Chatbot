@@ -7,7 +7,7 @@ body{margin:0;min-height:100vh;background:transparent}
 .launcher-icon{position:relative;display:grid;place-items:center;width:76px;height:76px;border:3px solid white;border-radius:50%;background:#fff;box-shadow:0 9px 30px #244be866;flex:none}
 .launcher-icon img{width:100%;height:100%;object-fit:cover;padding:0;background:#fff;border-radius:50%}
 .launcher-dot{position:absolute;right:1px;top:0;width:13px;height:13px;background:#24d69a;border:2px solid white;border-radius:50%}
-.chat-window{position:fixed;right:26px;top:50%;width:410px;height:min(380px,calc(100dvh - 40px));max-height:calc(100vh - 40px);background:#fff;border:1px solid #e6eaff;border-radius:27px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 75px #213b9c35;z-index:1100;opacity:0;transform:translateY(calc(-50% + 14px)) scale(.985);pointer-events:none;transition:opacity .2s,transform .2s}
+.chat-window{position:fixed;right:26px;top:50%;width:min(440px,calc(100vw - 52px));height:min(620px,calc(100dvh - 48px));max-height:calc(100vh - 48px);background:#fff;border:1px solid #e6eaff;border-radius:27px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 75px #213b9c35;z-index:1100;opacity:0;transform:translateY(calc(-50% + 14px)) scale(.985);pointer-events:none;transition:opacity .2s,transform .2s}
 .chat-window.open{opacity:1;transform:translateY(-50%) scale(1);pointer-events:auto}
 .chat-header{min-height:126px;padding:19px 18px;display:flex;align-items:center;gap:13px;color:#fff;background:linear-gradient(112deg,#05aefb 0%,#064fe5 46%,#5530ee 100%);position:relative}
 .avatar-wrap{width:73px;height:73px;flex:none;border-radius:50%;padding:3px;background:linear-gradient(140deg,#66eaff,#a48aff);box-shadow:0 0 20px #b7d5ff88}
@@ -23,7 +23,7 @@ body{margin:0;min-height:100vh;background:transparent}
 .chat-scroll{padding:19px 15px 14px;overflow-y:auto;flex:1;background:linear-gradient(180deg,#fbfcff,#fff)}
 .message-row{display:flex;gap:9px;margin:5px 0 15px;align-items:flex-start}
 .mini-avatar{width:39px;height:39px;border-radius:50%;object-fit:cover;padding:0;background:#fff;border:2px solid #e3ebff;flex:none}
-.bubble{max-width:285px;padding:13px 15px;border-radius:20px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.bubble{max-width:340px;padding:13px 15px;border-radius:20px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
 .bot-bubble{background:linear-gradient(135deg,#f0f2fb,#e9ecf9);border-top-left-radius:6px;color:#111b3d}
 .message-row time{display:block;font-size:10px;color:#7e8bb4;margin:5px 0 0 9px}
 .user-row{justify-content:flex-end}
@@ -45,4 +45,4 @@ body{margin:0;min-height:100vh;background:transparent}
 .chat-footer span{color:#2458ed;font-size:16px;vertical-align:-1px;margin-right:4px}
 .chat-footer b{color:#1244d9}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:520px){.launcher{right:17px;bottom:17px;gap:8px}.launcher-label{padding:10px 13px;font-size:12px}.launcher-icon{width:65px;height:65px}.chat-window{right:9px;top:50%;width:calc(100vw - 18px);height:min(380px,calc(100dvh - 32px));max-height:calc(100vh - 32px);border-radius:22px}.chat-header{min-height:112px;padding:14px}.avatar-wrap{width:61px;height:61px}.header-copy strong{font-size:21px}.header-actions{gap:4px}.header-actions button{width:30px;height:30px}.bubble{max-width:calc(100vw - 115px)}.quick-actions{margin-left:0;justify-content:center}.quick-actions button{padding:8px 9px}}
+@media(max-width:520px){.launcher{right:17px;bottom:17px;gap:8px}.launcher-label{padding:10px 13px;font-size:12px}.launcher-icon{width:65px;height:65px}.chat-window{right:9px;top:50%;width:calc(100vw - 18px);height:min(620px,calc(100dvh - 32px));max-height:calc(100vh - 32px);border-radius:22px}.chat-header{min-height:112px;padding:14px}.avatar-wrap{width:61px;height:61px}.header-copy strong{font-size:21px}.header-actions{gap:4px}.header-actions button{width:30px;height:30px}.bubble{max-width:calc(100vw - 115px)}.quick-actions{margin-left:0;justify-content:center}.quick-actions button{padding:8px 9px}}
