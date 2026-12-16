@@ -38,9 +38,9 @@ This project recreates the supplied SkiezBot launcher and chat-window design. It
    python -m uvicorn main:app --reload --host 127.0.0.1 --port 8004
    ```
 
-8. Open http://127.0.0.1:8004 in Chrome. The website and `/api/chat` are served by the same FastAPI app, so no separate frontend server is needed.
+8. Open http://127.0.0.1:8000 in Chrome. The website and `/api/chat` are served by the same FastAPI app, so no separate frontend server is needed.
 
-9. Check API status at http://127.0.0.1:8004/api/health and interactive API docs at http://127.0.0.1:8004/docs.
+
 
 ## Connect to the company's existing website
 
