@@ -26,9 +26,9 @@
     const root = host.attachShadow({ mode: "open" });
 
     root.innerHTML = `
-      <link rel="stylesheet" href="${asset("style.css?v=13")}">
+      <link rel="stylesheet" href="${asset("style.css?v=14")}">
       <button class="launcher" id="launcher" aria-label="Open Aira chat" aria-expanded="false">
-        <span class="launcher-label">Chat with us</span>
+        <span class="launcher-label">Chat with Aira ✦</span>
         <span class="launcher-icon" aria-hidden="true">
           <img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="">
           <span class="launcher-dot"></span>
@@ -40,7 +40,7 @@
           <div class="avatar-wrap"><img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="Aira, Skiez friendly chat assistant"></div>
           <div class="header-copy">
             <strong>Aira</strong>
-            <span class="subtitle">Your friendly AI assistant</span>
+            <span class="subtitle">Skiez Technologies · AI Assistant</span>
             <span class="status"><i></i> Online · Ready to help</span>
           </div>
           <div class="header-actions">
@@ -51,18 +51,17 @@
         </header>
 
         <div class="chat-scroll" id="chatScroll">
-          <div class="message-row bot-row">
-            <img class="mini-avatar" src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="">
-            <div>
-              <div class="bubble bot-bubble">Hi there! 👋<br>I'm Aira, your assistant at Skiez.<br>What can I help you with?</div>
-              <time>Just now</time>
+          <div class="welcome-hero">
+            <div class="hero-avatar"><img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="Aira"></div>
+            <h2>Hello! I'm Aira 👋</h2>
+            <p>Your smart AI assistant from Skiez Technologies. Ask me about our services, projects, or support.</p>
+            <div class="hero-chips"><span>Services</span><span>Support</span><span>Projects</span><span>Company</span></div>
+            <div class="quick-actions" id="quickActions">
+              <button data-prompt="What services do you offer?"><span>▣</span> Our Services</button>
+              <button data-prompt="Tell me about your company."><span>▦</span> About Us</button>
+              <button data-prompt="What are your frequently asked questions?"><span>?</span> FAQs</button>
+              <button data-prompt="How can I get started?"><span>🚀</span> Get Started</button>
             </div>
-          </div>
-          <div class="quick-actions" id="quickActions">
-            <button data-prompt="What services do you offer?"><span>▣</span> Our Services</button>
-            <button data-prompt="Tell me about your company."><span>▦</span> About Us</button>
-            <button data-prompt="What are your frequently asked questions?"><span>?</span> FAQs</button>
-            <button data-prompt="How can I get started?"><span>🚀</span> Get Started</button>
           </div>
         </div>
 
