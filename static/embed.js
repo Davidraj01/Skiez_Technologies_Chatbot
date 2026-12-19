@@ -26,7 +26,7 @@
     const root = host.attachShadow({ mode: "open" });
 
     root.innerHTML = `
-      <link rel="stylesheet" href="${asset("style.css?v=10")}">
+      <link rel="stylesheet" href="${asset("style.css?v=11")}">
       <button class="launcher" id="launcher" aria-label="Open Aira chat" aria-expanded="false">
         <span class="launcher-label">Chat with us</span>
         <span class="launcher-icon" aria-hidden="true">

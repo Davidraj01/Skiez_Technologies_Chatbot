@@ -1,13 +1,13 @@
 :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#111b3d;font-synthesis:none}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;background:transparent}
-.launcher{position:fixed;right:26px;bottom:24px;display:flex;align-items:center;gap:10px;border:0;border-radius:0;padding:0;background:transparent;box-shadow:none;cursor:pointer;z-index:1000;overflow:visible;transition:transform .2s}
+.launcher{position:fixed;right:26px;bottom:24px;display:flex;align-items:center;gap:10px;border:0;border-radius:0;padding:0;background:transparent;box-shadow:none;cursor:pointer;z-index:2147483001;overflow:visible;transition:transform .2s}
 .launcher:hover{transform:translateY(-4px)}
 .launcher-label{padding:12px 16px;border:1px solid #e6eaff;border-radius:22px;background:#fff;box-shadow:0 9px 30px #244be833;color:#111b3d;font-size:14px;font-weight:650;white-space:nowrap}
 .launcher-icon{position:relative;display:grid;place-items:center;width:76px;height:76px;border:3px solid white;border-radius:50%;background:#fff;box-shadow:0 9px 30px #244be866;flex:none}
 .launcher-icon img{width:100%;height:100%;object-fit:contain;padding:7px;background:#fff;border-radius:50%}
 .launcher-dot{position:absolute;right:1px;top:0;width:13px;height:13px;background:#24d69a;border:2px solid white;border-radius:50%}
-.chat-window{position:fixed;right:26px;bottom:115px;width:410px;height:min(650px,calc(100dvh - 145px));background:#fff;border:1px solid #e6eaff;border-radius:27px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 75px #213b9c35;z-index:999;opacity:0;transform:translateY(14px) scale(.985);pointer-events:none;transition:opacity .2s,transform .2s}
+.chat-window{position:fixed;right:26px;bottom:115px;width:410px;height:min(650px,calc(100dvh - 145px));background:#fff;border:1px solid #e6eaff;border-radius:27px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 75px #213b9c35;z-index:2147483000;opacity:0;transform:translateY(14px) scale(.985);pointer-events:none;transition:opacity .2s,transform .2s}
 .chat-window.open{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
 .chat-header{min-height:126px;padding:19px 18px;display:flex;align-items:center;gap:13px;color:#fff;background:linear-gradient(112deg,#05aefb 0%,#064fe5 46%,#5530ee 100%);position:relative}
 .avatar-wrap{width:73px;height:73px;flex:none;border-radius:50%;padding:3px;background:linear-gradient(140deg,#66eaff,#a48aff);box-shadow:0 0 20px #b7d5ff88}
