@@ -26,7 +26,7 @@
     const root = host.attachShadow({ mode: "open" });
 
     root.innerHTML = `
-      <link rel="stylesheet" href="${asset("style.css?v=11")}">
+      <link rel="stylesheet" href="${asset("style.css?v=12")}">
       <button class="launcher" id="launcher" aria-label="Open Aira chat" aria-expanded="false">
         <span class="launcher-label">Chat with us</span>
         <span class="launcher-icon" aria-hidden="true">
@@ -44,6 +44,7 @@
             <span class="status"><i></i> Online · Ready to help</span>
           </div>
           <div class="header-actions">
+            <button id="newChat" aria-label="Start a new chat" title="New chat">↻</button>
             <button id="minimize" aria-label="Minimize chat" title="Minimize">−</button>
             <button id="close" aria-label="Close chat" title="Close">×</button>
           </div>
@@ -87,8 +88,9 @@
     const input = $("messageInput");
     const send = $("sendButton");
     const scroll = $("chatScroll");
-    const quickActions = $("quickActions");
     const history = [];
+    const welcomeHtml = scroll.innerHTML;
+    let busy = false;
 
     const toggle = (open) => {
       panel.classList.toggle("open", open);
@@ -99,6 +101,22 @@
     launcher.addEventListener("click", () => toggle(!panel.classList.contains("open")));
     $("close").addEventListener("click", () => toggle(false));
     $("minimize").addEventListener("click", () => toggle(false));
+
+    const bindQuickActions = () => {
+      scroll.querySelectorAll(".quick-actions button").forEach((button) => {
+        button.addEventListener("click", () => sendMessage(button.dataset.prompt));
+      });
+    };
+    bindQuickActions();
+
+    $("newChat").addEventListener("click", () => {
+      if (busy) return;
+      history.length = 0;
+      scroll.innerHTML = welcomeHtml;
+      bindQuickActions();
+      input.value = "";
+      input.focus();
+    });
 
     // Safe, minimal formatting for AI replies: escape everything, then allow **bold** and "- " bullets
     const escapeHtml = (s) =>
@@ -132,20 +150,26 @@
       scroll.scrollTop = scroll.scrollHeight;
     };
 
+    const addTyping = () => {
+      const row = document.createElement("div");
+      row.className = "message-row bot-row";
+      row.innerHTML = `<img class="mini-avatar" src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt=""><div><div class="bubble bot-bubble typing-bubble" role="status" aria-label="Aira is typing"><i></i><i></i><i></i></div></div>`;
+      scroll.appendChild(row);
+      scroll.scrollTop = scroll.scrollHeight;
+      return row;
+    };
+
     const sendMessage = async (value) => {
       const text = value.trim();
-      if (!text || send.disabled) return;
-      quickActions?.remove();
+      if (!text || busy) return;
+      busy = true;
+      scroll.querySelector(".quick-actions")?.remove();
       addMessage("user", text);
       history.push({ role: "user", content: text });
       input.value = "";
       send.disabled = true;
 
-      const typing = document.createElement("div");
-      typing.className = "typing";
-      typing.textContent = "Aira is typing…";
-      scroll.appendChild(typing);
-      scroll.scrollTop = scroll.scrollHeight;
+      const typing = addTyping();
 
       try {
         const response = await fetch(`${BASE}/api/chat`, {
@@ -164,6 +188,7 @@
       } finally {
         typing.remove();
         send.disabled = false;
+        busy = false;
         input.focus();
       }
     };
@@ -171,9 +196,6 @@
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       sendMessage(input.value);
-    });
-    quickActions?.querySelectorAll("button").forEach((button) => {
-      button.addEventListener("click", () => sendMessage(button.dataset.prompt));
     });
   };
 
