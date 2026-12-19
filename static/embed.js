@@ -26,21 +26,21 @@
     const root = host.attachShadow({ mode: "open" });
 
     root.innerHTML = `
-      <link rel="stylesheet" href="${asset("style.css?v=14")}">
+      <link rel="stylesheet" href="${asset("style.css?v=15")}">
       <button class="launcher" id="launcher" aria-label="Open Aira chat" aria-expanded="false">
-        <span class="launcher-label">Chat with Aira ✦</span>
+        <span class="launcher-label">Chat with Aira</span>
         <span class="launcher-icon" aria-hidden="true">
-          <img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="">
+          <img src="${asset("skiezbot-avatar.jpg")}" alt="">
           <span class="launcher-dot"></span>
         </span>
       </button>
 
       <section class="chat-window" id="chatWindow" aria-label="Aira chat" aria-hidden="true">
         <header class="chat-header">
-          <div class="avatar-wrap"><img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="Aira, Skiez friendly chat assistant"></div>
+          <div class="avatar-wrap"><img src="${asset("skiezbot-avatar.jpg")}" alt="Aira, Skiez friendly chat assistant"></div>
           <div class="header-copy">
             <strong>Aira</strong>
-            <span class="subtitle">Skiez Technologies · AI Assistant</span>
+            <span class="subtitle">Skiez Technologies · Smart AI Assistant</span>
             <span class="status"><i></i> Online · Ready to help</span>
           </div>
           <div class="header-actions">
@@ -52,7 +52,7 @@
 
         <div class="chat-scroll" id="chatScroll">
           <div class="welcome-hero">
-            <div class="hero-avatar"><img src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt="Aira"></div>
+            <div class="hero-avatar"><img src="${asset("skiezbot-avatar.jpg")}" alt="Aira"></div>
             <h2>Hello! I'm Aira 👋</h2>
             <p>Your smart AI assistant from Skiez Technologies. Ask me about our services, projects, or support.</p>
             <div class="hero-chips"><span>Services</span><span>Support</span><span>Projects</span><span>Company</span></div>
@@ -132,7 +132,7 @@
       if (role === "bot") {
         const avatar = document.createElement("img");
         avatar.className = "mini-avatar";
-        avatar.src = asset("skiez-friendly-chat-assistant-badge.png");
+        avatar.src = asset("skiezbot-avatar.jpg");
         avatar.alt = "";
         row.appendChild(avatar);
       }
@@ -152,7 +152,7 @@
     const addTyping = () => {
       const row = document.createElement("div");
       row.className = "message-row bot-row";
-      row.innerHTML = `<img class="mini-avatar" src="${asset("skiez-friendly-chat-assistant-badge.png")}" alt=""><div><div class="bubble bot-bubble typing-bubble" role="status" aria-label="Aira is typing"><i></i><i></i><i></i></div></div>`;
+      row.innerHTML = `<img class="mini-avatar" src="${asset("skiezbot-avatar.jpg")}" alt=""><div><div class="bubble bot-bubble typing-bubble" role="status" aria-label="Aira is typing"><i></i><i></i><i></i></div></div>`;
       scroll.appendChild(row);
       scroll.scrollTop = scroll.scrollHeight;
       return row;

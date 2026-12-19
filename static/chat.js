@@ -9,7 +9,7 @@
   const send = document.getElementById("sendButton");
   const scroll = document.getElementById("chatScroll");
 
-  const AVATAR = "/static/skiez-friendly-chat-assistant-badge.png";
+  const AVATAR = "/static/skiezbot-avatar.jpg";
   const welcomeHtml = scroll.innerHTML;
   let history = [];
   let busy = false;
