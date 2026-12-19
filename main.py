@@ -5,6 +5,7 @@ from typing import Literal
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from groq import Groq, APIError
@@ -15,6 +16,22 @@ BASE_DIR = Path(__file__).resolve().parent
 FAQ_FILE = BASE_DIR / "company_faq.json"
 
 app = FastAPI(title="SkiezBot API", version="1.0.0")
+
+# CORS Configuration
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv("ALLOWED_ORIGINS", "").split(",")
+    if origin.strip()
+]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization"],
+)
+
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
 
@@ -55,7 +72,7 @@ def chat(request: ChatRequest):
 
     company = load_company_info()
     system_prompt = f"""
-You are SkiezBot, the professional AI website assistant for {company.get('company_name', 'our company')}.
+You are Aira, the professional AI website assistant for {company.get('company_name', 'our company')}.
 Respond in a warm, polished, concise and helpful way.
 Use only the company information below for company-specific claims.
 Never invent prices, contact details, services, policies, customer names or guarantees.

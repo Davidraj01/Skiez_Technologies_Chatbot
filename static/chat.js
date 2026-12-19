@@ -26,7 +26,7 @@
     if (role === "bot") {
       const avatar = document.createElement("img");
       avatar.className = "mini-avatar";
-      avatar.src = "/static/skiez-avatar.png";
+      avatar.src = "/static/skiez-friendly-chat-assistant-badge.png";
       avatar.alt = "";
       row.appendChild(avatar);
     }
@@ -53,7 +53,7 @@
 
     const typing = document.createElement("div");
     typing.className = "typing";
-    typing.textContent = "SkiezBot is typing…";
+    typing.textContent = "Aira is typing…";
     scroll.appendChild(typing);
     scroll.scrollTop = scroll.scrollHeight;
 
