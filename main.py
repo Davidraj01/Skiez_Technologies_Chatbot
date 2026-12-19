@@ -61,6 +61,15 @@ def get_client() -> Groq:
 
 
 @app.middleware("http")
+async def no_cache_static(request: Request, call_next):
+    response = await call_next(request)
+    if request.url.path.startswith("/static/"):
+        # Browsers must revalidate widget files, so a new deploy shows up at once.
+        response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
+@app.middleware("http")
 async def rate_limit(request: Request, call_next):
     if request.url.path == "/api/chat" and request.method == "POST":
         ip = request.client.host if request.client else "unknown"
